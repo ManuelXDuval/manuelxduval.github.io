@@ -39,5 +39,5 @@ gem "http_parser.rb", "~> 0.6.0", :platforms => [:jruby]
 gem "webrick", "~> 1.8.2" 
 gem 'jekyll-toc'  
 gem "rexml", "~> 3.4.2"
-gem "nokogiri", "~>1.18.3"
+gem "nokogiri", "~>1.19.1"
 gem "uri", "~>0.13.2"
