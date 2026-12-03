@@ -7,13 +7,11 @@ layout: home
 
 
 ## Manuel X. Duval, Bioinformatics Scientist     
-### Serve the Biotech and AgroTech industries.  
-  + Address biotech industry needs by sourcing relevant data sets and analysis methods.  
-  + Adopt reproducible research principles.  
-  + Apply predictive modeling methods to identify genomic quantity(ies) contributing to the identification of novel therapeutic targets, target validation, disease selection/expansion, and identification of translational biomarkers.  
-  + Build and validate models with genomics' features aimed at predicting endpoints.  
-  + Extensive user of biological data, including nucleic-acid sequencing data.  
-  + Familiar with current molecular biology, nextgen sequencing technologies and genome editing technologies.  
+### Biotech & AgroTech Data Science and Computational Biology.  
+  + Source and curate domain-relevant datasets and analytical workflows tailored to biotech and agrotech R&D challenges.   
+  + Apply reproducible research practices—version-controlled code, documented pipelines, and auditable analyses.    
+  + Build and validate predictive models using genomic features to prioritize and validate novel therapeutic targets, guide indication selection/expansion, discover translational biomarkers, and forecast key study or breeding endpoints.  
+  + Work extensively with multi-omics and nucleic-acid sequencing datasets, grounded in modern molecular biology, next-generation sequencing (NGS), and genome-editing technologies. 
 
 ### Applied technologies:  
   + R Project for Statistical Computing  
