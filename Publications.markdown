@@ -14,6 +14,9 @@ order: 2
   
 <hr />  
 # Peer-reviewed journal articles   
+
+* Duval, M., (2026), A Pipeline for Mapping FDA-Approved Nucleic Acid Amplification Tests (NAATs) to NCBI Taxonomy.  [10.12688/f1000research.190972.1](https://f1000research.com/articles/15-1705){:target="_blank"}     
+
 * Nair, S. S., Chakravarty, D., Balan, S., Hakansson, A., Duval, M., Davicioni, Elai., Liu, Y., ...Tewari, A K. (2025) Prostate cancer in situ autovaccination with the intratumoral viral mimic poly-ICLC: Modulating the cold tumor microenvironment. [Med 100879 (2025) doi:10.1016/J.MEDJ.2025.100879](https://www.cell.com/med/fulltext/S2666-6340%2825%2900306-X){:target="_blank"}  
   
 * de Leeuw, MA and Duval, M. (2020), The Presence of Periodontal Pathogens in Gastric Cancer. [Explor Res Hypothesis Med. 2020;5(3):87-96](https://dx.doi.org/10.14218/ERHM.2020.00024){:target="_blank"}     
